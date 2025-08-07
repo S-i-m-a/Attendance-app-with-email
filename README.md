@@ -52,15 +52,4 @@ Set your email and app password
 
 ⚠️ Use an app password instead of your real email password (especially with Gmail)
 
-📂 Folder Structure
-css
-Copy
-Edit
-attendanceapp/
-├── main.py
-├── gui/
-├── utils/
-├── data/
-├── email_config.py
-.gitignore
-requirements.txt
+📂 Folder Structure css Copy Edit attendanceapp/ ├── main.py ├── gui/ ├── utils/ ├── data/ ├── email_config.py .gitignore requirements.txt
